@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.eggs/
+dist/
+build/
+*.log
+output/
+*.ckpt
+*.safetensors
+*.bin
+.git/
+.env
+venv/
+.conda/
+*.swp
+.DS_Store
+
+# ms-swift framework (install via: pip install ms-swift)
+qwen-finetune/.git
